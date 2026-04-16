@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mouse Events</title>
+</head>
+
+<body>
+
+<p>Click anywhere on the page:</p>
+<div id="clickDiv" onclick="clickEvent()">Click me</div><br><br>
+
+<p>Double-click anywhere on the page:</p>
+<div id="dblClickDiv" ondblclick="dblClickEvent()">Double-click me</div><br><br>
+
+<p>Scroll the page:</p>
+<div id="scrollDiv" onscroll="scrollEvent()" style="width:100%; height:100px; 
+overflow:auto; border:1px solid #000;">
+    <div style="height:300px; background-color:#ccc;">Scroll inside this box</div>
+</div><br><br>
+
+<p>Mouse over the text:</p>
+<div id="mouseoverDiv" onmouseover="mouseOverEvent()">move mouse to meeeee:</div><br><br>
+
+<p>Mouse out of the text:</p>
+<div id="mouseoutDiv" onmouseout="mouseOutEvent()"> remove Mouse out of me</div><br><br>
+
+<p id="output"></p>
+
+<script type="text/javascript">
+
+function clickEvent() {
+    document.body.style.backgroundColor = "lightblue";
+    document.body.style.fontSize = "50px"; 
+    document.getElementById("output").innerText = "You clicked click event";
+}
+function dblClickEvent() {
+    document.body.style.color = "green"; 
+    document.body.style.padding = "300px"; 
+    document.getElementById("output").innerText = "You double-clicked event is workingggg.....";
+}
+function scrollEvent() {
+    document.body.style.color = "orange";  
+    document.getElementById("output").innerText = "You scrolled function also working...";
+}
+function mouseOverEvent() {
+    document.body.style.fontFamily = "'Arial', sans-serif";  
+    document.body.style.backgroundImage = "url('data:image/jpeg;base64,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')";  // Background image
+    document.getElementById("output").innerText = "You hovered IS working";
+}
+function mouseOutEvent() {
+    document.body.style.border = "10px dotted gray";  
+    document.body.style.fontFamily = "'Courier New', Courier, monospace";  
+    document.getElementById("output").innerText = "You mouse out is out of thr div";
+}
+
+</script>
+
+</body>
+</html>

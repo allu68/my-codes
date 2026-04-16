@@ -1,0 +1,76 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <title>WORKING WITH QUERY SELECTOR</title>
+    <style type="text/css">
+      #i1 {
+        border: 2px red solid;
+      }
+      #i2 {
+        border: 2px blue solid;
+      }
+      #i3 {
+        border: 2px yellow solid;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>WORKING OF QUERY SELECTOR</h1>
+    <img id="i1" src="BEC.JPG" height="100" width="100" />
+    <img id="i2" src="BEC.JPG" height="100" width="100" />
+    <img id="i3" src="BEC.JPG" height="100" width="100" />
+    <p>MOVE THE CURSOR USING COLOR NAME</p>
+    <br><br>
+    <label id="label1">blue</label> ---
+    <label id="label2">red</label> ---
+    <label id="label3">yellow</label> ---
+    <input id="text" type="text" />
+
+    <script type="text/javascript">
+      if (document.querySelector) {
+        var a = document.querySelector('#label1');
+        var b = document.querySelector('#label2');
+        var c = document.querySelector('#label3');
+      }
+
+   
+      a.onmouseover = function () {
+        document.querySelector('#text').value = "this is blue color";
+        document.querySelector('#text').style.color = "blue";
+        document.querySelector('#i1').style.borderRadius = "50px";
+      };
+
+      b.onmouseover = function () {
+        document.querySelector('#text').value = "this is red color";
+        document.querySelector('#text').style.color = "red";
+        document.querySelector('#i2').style.borderRadius = "50px";
+      };
+
+      c.onmouseover = function () {
+        document.querySelector('#text').value = "this is yellow color";
+        document.querySelector('#text').style.color = "yellow";
+        document.querySelector('#i3').style.borderRadius = "50px";
+      };
+
+
+      a.onmouseout = function () {
+        document.querySelector('#text').value = "this is blue color";
+        document.querySelector('#text').style.color = "blue";
+        document.querySelector('#i1').style.borderRadius = "0px";
+      };
+
+      b.onmouseout = function () {
+        document.querySelector('#text').value = "this is red color";
+        document.querySelector('#text').style.color = "red";
+        document.querySelector('#i2').style.borderRadius = "0px";
+      };
+
+     
+      c.onmouseout = function () {
+        document.querySelector('#text').value = "this is yellow color";
+        document.querySelector('#text').style.color = "yellow";
+        document.querySelector('#i3').style.borderRadius = "0px";
+      };
+    </script>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+
+    <style>
+        /* Universal selector */
+        * {
+            margin-left: 50px;
+            margin-right: 10px;
+        }
+
+        /* Type selectors */
+        h1 {
+            background-color: tan;
+            font-family: Algerian, serif;
+        }
+
+        h4 {
+            background-color: lime;
+            padding: 10px;
+        }
+
+        p {
+            font-size: 25px;
+            background-color: skyblue;
+            padding: 10px;
+        }
+
+        /* Class selector */
+        .theory {
+            color: black;
+        }
+
+        /* ID selectors */
+        #list1 {
+            border: 2px solid blue;
+            padding: 15px;
+        }
+
+        #list2 {
+            border: 2px solid darkgreen;
+            padding: 15px;
+        }
+
+        /* Child selector */
+        ol > li {
+            font-family: Algerian, serif;
+            margin-bottom: 10px;
+        }
+
+        /* Descendant selector */
+        ol b {
+            color: red;
+        }
+
+        /* Adjacent sibling selector */
+        p + h1 {
+            border: 5px dotted green;
+        }
+
+        /* Attribute selector */
+        [id] {
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 class="theory">CSS All Selectors</h1>
+
+    <p class="intro">CSS applies styles to your HTML document</p>
+
+    <p class="theory">CSS styles are applied in three ways</p>
+
+    <div id="list1">
+        <ol>
+            <li>Inline Style</li>
+            <li>Internal Style Sheet</li>
+            <li>External Style Sheet</li>
+        </ol>
+    </div>
+
+    <h4>Type selector using background color</h4>
+
+    <div id="list2">
+        <ul>
+            <li>DBMS</li>
+            <li>Operating System</li>
+            <li>Linux</li>
+        </ul>
+    </div>
+
+</body>
+</html>

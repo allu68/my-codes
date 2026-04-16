@@ -1,0 +1,29 @@
+<html>
+<head>
+<title>Timer</title>
+
+<script>
+var sec = 10;
+
+function f1()
+{
+    sec = sec - 1;
+    document.getElementById("t1").innerHTML = sec;
+
+    if(sec > 0)
+    {
+        setTimeout(f1,1000);
+    }
+}
+</script>
+
+</head>
+
+<body onload="f1()" style="text-align:center; font-size:60px;">
+
+<h2 style="font-size:40px;">Countdown Timer</h2>
+
+<p id="t1" style="color:red;">10</p>
+
+</body>
+</html>

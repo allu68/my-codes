@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Keyboard Events</title>
+
+<script>
+function keyDownEvent(){
+document.getElementById("result").innerHTML="Key already  pressed ";
+}
+
+function keyPressEvent(){
+document.getElementById("result").innerHTML="Key is pressed in process";
+}
+
+function keyUpEvent(){
+document.getElementById("result").innerHTML="Key is realeased from key board";
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Keyboard Events Demo</h2>
+
+<input type="text"
+onkeydown="keyDownEvent()"
+onkeypress="keyPressEvent()"
+onkeyup="keyUpEvent()"
+placeholder="Press any key here">
+
+<p id="result">Press any key</p>
+
+</body>
+</html>

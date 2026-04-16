@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM all examples</title>
+</head>
+<body>
+  <div id="div1" style="border: 2px solid green; height: 200px; width: 400px; overflow: scroll;">
+    <p id="p1">This is a paragraph.</p>
+    <p id="p2">This is another paragraph.</p>
+  </div>
+
+  <button onclick="M1()">Insert</button>
+
+  <script type="text/javascript">
+    function M1() {
+      // Ask user which element to create
+      var elementType = prompt("Enter which element you want to create:");
+      var para = document.createElement(elementType);
+
+      // Ask user for text content
+      var textContent = prompt("Enter the text you want:");
+      var node = document.createTextNode(textContent);
+
+      // Append text to the new element
+      para.appendChild(node);
+
+      // Append the new element to the div
+      var container = document.getElementById("div1");
+      container.appendChild(para);
+    }
+  </script>
+     <hr>
+   <div id="div2">
+    <p id="p11">This is a paragraph.</p>
+	<p id="p3">This is BELOW</p>
+  <p id="p3">This is BELOW</p>
+  <p id="p3">This is BELOW</p>
+  <p id="p3">This is BELOW</p>
+    <p id="p22">This is another paragraph.</p>
+  </div>
+  <p id="p3">This is BELOW</p>
+  
+  <button onclick="f1()">Remove</button>
+
+  <script type="text/javascript">
+    function f1() {
+      // Get the parent element
+      var parent = document.getElementById("div2");
+
+      // Get the child element to remove
+      var child = document.getElementById("p3");
+
+      // Remove the child from the parent
+      parent.removeChild(child);
+    }
+  </script>
+  <hr>
+  <div id="div3">
+    <p id="p111">This is a paragraph.</p>
+    <p id="p222">This is a para.</p>
+  </div>
+
+  <button onclick="j1()">Insert Before</button>
+
+  <script type="text/javascript">
+    function j1() {
+        // Ask user which element to create
+        var elementType = prompt("Enter the element you want to create:");
+        var newEl = document.createElement(elementType);
+
+        // Ask user for text content
+        var txt = prompt("Enter the text for the element:");
+        var node = document.createTextNode(txt);
+
+        newEl.appendChild(node);
+
+        // Get parent and reference child
+        var parent = document.getElementById("div3");
+        var refChild = document.getElementById("p111");
+
+        // Insert new element before the reference child
+        parent.insertBefore(newEl, refChild);
+    }
+  </script>
+  <hr>
+  <div id="div4">
+    <p id="p1111">This is an old paragraph.</p>
+  </div>
+
+  <button onclick="k1()">Replace</button>
+
+  <script type="text/javascript">
+    function k1() {
+      // Get the parent element
+      var parent = document.getElementById("div4");
+
+      // Get the child element to be replaced
+      var child = document.getElementById("p1111");
+
+      // Create a new paragraph element
+      var newPara = document.createElement("p");
+      var newText = document.createTextNode("This is new how is it");
+      newPara.appendChild(newText);
+
+      // Replace the old child with the new one
+      parent.replaceChild(newPara, child);
+    }
+  </script>
+  
+</body>
+</html>

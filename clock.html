@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>  timer  </title>
+<script type= "text/javascript">
+var t,i;
+function timedmsg(){
+document.getElementById("msg").innerHTML="you jhave 5 sec to stop timer message";
+t = setTimeout("alert('this is alert message')",5000);
+}
+function cleartimedmsg(){
+clearTimeout(t);
+}
+function intervalmsg(){
+document.getElementById("msg").innerHTML="you have  6 sec to stop timer interval massage";
+i = setInterval("alert('interval message')",5000);
+}
+function clearintervalmsg(){
+clearinterval(i);
+}
+</script>
+</head>
+<body>
+<h1> demonstrate calling function with timerr </h1>
+<h3> <p id="msg"></p></h3>
+<button onclick= "timedmsg()"> set time alert box </button><br><br><br>
+<button onclick= "cleartimemsg()"> clear time  alert box </button><br><br><br>
+<button onclick= "intervalmsg()"> set interval alert box </button><br><br><br>
+<button onclick= "clearintrvalmsg()"> cler intravl alert box </button><br><br><br>
+</body>
+</html>

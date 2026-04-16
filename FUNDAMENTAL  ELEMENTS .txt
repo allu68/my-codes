@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title> Physical Tags </title>
+</head>
+<body>
+<b> KHAIRULLAH </b> <br>
+<i> KHAIRULLAH </i><br>
+<marquee> KHAIRULLAH</marquee><br>
+<strike> KHAIRULLAH </strike><br>
+<u> KHAIRULLAH </u><br>
+<small> KHAIRULLAH </small><br>
+<big> khairullah </big><br>
+bec<sup> 10 </sup><br>
+cec<sub> 10 </sub> <br>
+<p> this is bapatla engineering college.... </p>
+<strong> khairullah </strong>
+</body>
+</html>

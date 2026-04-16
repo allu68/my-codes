@@ -1,0 +1,54 @@
+<html>
+<head>
+    <title>ES6 Demo</title>
+</head>
+<body>
+<script>
+    // 1. ES6 Variable Declaration
+    let name = "khairullah";
+    const college = "bec";
+
+    // 2. Template Literals
+    document.write(`Name: ${name}, College: ${college} <br>`);
+
+    // 3. Arrow Functions
+    const add = (a,b) => a + b;
+    document.write("Addition: " + add(55,3) + "<br>");
+
+    // 4. Default Parameters
+    function greet(user="khairullah") {
+        document.write(`good morning ${user} <br>`);
+    }
+
+    greet();        
+    greet("suresh sir"); 
+
+    // 5. Destructuring
+    const student = {id:604, branch:"Infromation Technology"};
+    const {id, branch} = student;
+    document.write("Student ID: " + id + "<br>");
+    document.write("Branch: " + branch + "<br>");
+
+    // 6. Spread Operator
+    const arr1 = [1,2,3];
+    const arr2 = [...arr1,4,5];
+    document.write("New Array: " + arr2 + "<br>");
+
+    // 7. Classes in ES6
+    class Person {
+        constructor(name, age){
+            this.name = name;
+            this.age = age;
+        }
+
+        display(){
+            document.write(`Person Name: ${this.name}, Age: ${this.age} <br>`);
+        }
+    }
+
+    // Example of using the class
+    const p1 = new Person("khairullah", 20);
+    p1.display();
+</script>
+</body>
+</html>

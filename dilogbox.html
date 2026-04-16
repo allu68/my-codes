@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> dialog boxes </title>
+
+<script type= "text/javascript">
+function promptmsg(){
+  var name=prompt(" please enter the massage");
+  if (name==null)
+  name="visitor";
+  document.write("hi"+name+" ,  welcome to javascript")
+  }
+ function alertmsg(){
+alert("your order is successsful");
+}
+function confirmmsg(){
+confirm("you want to submit your deatils");
+}
+  </script>
+</head> 
+  <body>
+  
+  <h1 align="center"> </h1>
+ 
+  <h1>Demonstrate the popup boxes</h1>
+  
+  <button onclick="promptmsg()">Prompt Box</button><br><br><br>
+<button onclick="alertmsg()">Alert Box</button><br><br><br>
+<button onclick="confirmmsg()">Confirm Box</button><br><br><br>
+
+   <p id ="hello"> </p>
+  </body>
+  </html>

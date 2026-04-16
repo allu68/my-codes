@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Events</title>
+</head>
+
+<body>
+
+<form>
+FOCUSE TAB:
+<input type="text" id="myinput1" onfocus="focusevent()"><br><br>
+
+BLUR TAB:
+<input type="text" id="myinput2" onblur="blurevent()"><br><br>
+
+CHANGE TAB:
+<input type="text" id="myinput3" onchange="changeevent()"><br><br>
+
+INPUT TAB:
+<input type="text" id="myinput4" oninput="inputevent()"><br><br>
+
+<p id="output"></p>
+
+<script type="text/javascript">
+
+
+function focusevent(){
+    document.body.style.backgroundColor = "lightblue";  
+    document.getElementById("myinput1").style.border = "2px solid blue";  
+    document.getElementById("output").innerText = "Input is focused";
+}
+
+
+function blurevent(){
+    document.body.style.backgroundColor = "lightgray";  
+    document.getElementById("myinput2").style.border = "2px solid gray"; 
+    document.getElementById("output").innerText = "Input lost focus";
+}
+
+
+function changeevent(){
+    document.body.style.backgroundColor = "red";
+    document.getElementById("myinput3").style.border = "2px solid green";  
+    document.getElementById("output").innerText = "Input value changed";
+}
+
+function inputevent(){
+    document.body.style.backgroundColor = "lightyellow";  
+    document.getElementById("myinput4").style.border = "2px solid orange";  
+    document.getElementById("output").innerText = "Input value: " + document.getElementById("myinput4").value;
+}
+
+</script>
+
+</form>
+
+</body>
+</html>

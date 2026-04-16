@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Box Model </title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#2b6cff, #ffdd33, #ff3b3b);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+h3 {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #b9b9b9;
+    letter-spacing: 2px;
+}
+
+.box {
+    width: 420px;
+    box-sizing: border-box;
+    background-color: #e6ffff;
+    padding: 25px;
+    border: 6px inset #ffb3ff;
+    border-radius: 35px;
+    outline: 4px inset #8b7d6b;
+    outline-offset: 18px;
+    color: #223366;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.7;
+ 
+}
+
+.box:hover {
+    background-color: #fff2cc;
+    box-shadow: 0 0 20px #333333;
+    font-family: "Brush Script MT","Lucida Handwriting",cursive;
+}
+
+.box p {
+    margin: 30px 0;
+}
+</style>
+</head>
+
+<body>
+
+<h3>CSS BOX MODEL</h3>
+
+<div class="box">
+    <p><b>Content Area</b> – Where text and content appear.</p>
+    <p><b>Padding</b> – Space between content and border.</p>
+    <p><b>Border</b> – Surrounds padding and content.</p>
+    <p><b>Margin</b> – Space outside the border.</p>
+    <p><b>Outline</b> – Drawn outside border.</p>
+    <p><b>box-sizing: border-box</b> – Keeps total size fixed.</p>
+</div>
+
+</body>
+</html>

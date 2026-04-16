@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Forms</title>
+
+</head>
+<body>
+
+  <h1 align="center">Student Registration Form</h1>
+
+  <form>
+    <fieldset>
+      <legend>Personal Information</legend>  
+      Name: <input type="text" name="first-name">  
+      Middle Name: <input type="text" name="middle-name"> 
+      Last Name: <input type="text" name="last-name"><br><br>
+      Father's Name: <input type="text" name="father-name"> 
+      Mobile Number: <input type="tel" name="mobile-number"><br><br>
+      Email: <input type="email" name="email"> 
+      Password: <input type="password" name="password"><br><br>
+      Date of Birth: <input type="date" name="dob"><br><br>
+      Gender:<br>
+      <input type="radio" name="gender" value="female"> Female <br>
+      <input type="radio" name="gender" value="male"> Male <br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Academic Information</legend> 
+      Course Name: <input type="text" name="course" required><br><br>
+      Department: <input type="text" name="department" required><br><br>
+      Year/Semester: 
+      <select name="year-semester">
+        <option value="1year">1-year</option>
+        <option value="2year">2-year</option>
+        <option value="3year">3-year</option>
+        <option value="4year">4-year</option>
+      </select><br><br>
+    </fieldset>
+<div class="container">
+  <button>Click Me</button>
+</div>
+  </form>
+
+</body>
+</html>
